@@ -1,0 +1,1 @@
+This is what the first week post would look like. Do they automatically date the posts? Not sure.
